@@ -1,0 +1,6 @@
+{
+  "name": "أحمد سامر سليمان - Barber",
+  "description": "تطبيق صالون أحمد سامر سليمان لحجز مواعيد الحلاقة، متابعة موقع الحلاق بين حمص والقدموس، بطاقة الولاء للحلاقة المجانية، العروض، المنشورات، والمراسلة الخاصة.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
