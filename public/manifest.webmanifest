@@ -1,0 +1,21 @@
+{
+  "id": "/",
+  "name": "أحمد سامر سليمان - Barber",
+  "short_name": "أحمد سليمان",
+  "description": "تطبيق صالون أحمد سامر سليمان لحجز المواعيد وبطاقة الولاء ومتابعة موقع الحلاق بين حمص والقدموس.",
+  "start_url": "/",
+  "scope": "/",
+  "dir": "rtl",
+  "lang": "ar",
+  "display": "standalone",
+  "background_color": "#0a0a0c",
+  "theme_color": "#0a0a0c",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
